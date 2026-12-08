@@ -1,0 +1,240 @@
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #15131b;
+}
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500&display=swap");
+.pf {
+  --bg: #f5f4f0;
+  --ink: #1c1a24;
+  --soft: #5e5a66;
+  --plum: #5b2a4e;
+  --gold: #a9844c;
+  --line: #ddd8ce;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    300 1.05rem/1.7 Jost,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  min-height: 100vh;
+}
+@media (prefers-color-scheme: dark) {
+  .pf {
+    --bg: #15131b;
+    --ink: #ede8df;
+    --soft: #a7a1ae;
+    --plum: #c99bbe;
+    --gold: #cdae78;
+    --line: #2e2a36;
+  }
+}
+.pf * {
+  box-sizing: border-box;
+  margin: 0;
+}
+.pf h1,
+.pf h2,
+.pf h3,
+.pf .serif {
+  font-family: "Bodoni Moda", Didot, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.pf a {
+  color: inherit;
+}
+.pf a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.pf .wrap {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.pf nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+.pf nav .brand {
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+.pf nav .links {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+}
+.pf nav .links a {
+  text-decoration: none;
+  color: var(--soft);
+}
+.pf nav .links a:hover {
+  color: var(--plum);
+}
+.pf .hero {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3rem;
+  align-items: center;
+  min-height: 78vh;
+  padding: 2rem 0 4rem;
+}
+.pf .mono {
+  font-size: clamp(9rem, 26vw, 20rem);
+  line-height: 0.8;
+  color: var(--plum);
+  position: relative;
+  animation: pfRise 1.4s ease-out both;
+}
+.pf .mono::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -1.2rem;
+  height: 1px;
+  background: var(--gold);
+}
+.pf .hero h1 {
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+}
+.pf .hero p {
+  max-width: 32rem;
+  color: var(--soft);
+  margin-top: 1.2rem;
+  font-size: 1.15rem;
+}
+.pf .btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 1.8rem;
+  border: 1px solid var(--gold);
+  text-decoration: none;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+.pf .btn:hover {
+  background: var(--gold);
+  color: var(--bg);
+}
+.pf section {
+  padding: 5rem 0;
+  border-top: 1px solid var(--line);
+}
+.pf section h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+.pf .about {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 3rem;
+}
+.pf .about p {
+  max-width: 38rem;
+  margin-bottom: 1rem;
+}
+.pf .facts div {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.pf .facts span:first-child {
+  color: var(--soft);
+}
+.pf .work {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 2.5rem 3rem;
+}
+.pf .work article {
+  border-left: 1px solid var(--gold);
+  padding-left: 1.4rem;
+}
+.pf .work h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.3rem;
+}
+.pf .when {
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+.pf .work p {
+  color: var(--soft);
+  margin-top: 0.6rem;
+}
+.pf .skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+.pf .skills span {
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 2rem;
+}
+.pf .contact h2 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+}
+.pf .mail {
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  color: var(--plum);
+}
+.pf .contact ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.pf footer {
+  padding: 2rem 0 3rem;
+  color: var(--soft);
+  font-size: 0.9rem;
+}
+@keyframes pfRise {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pf .mono {
+    animation: none;
+  }
+}
+@media (max-width: 760px) {
+  .pf .hero,
+  .pf .about {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .pf .hero {
+    min-height: auto;
+  }
+  .pf nav .links {
+    gap: 1rem;
+    font-size: 0.85rem;
+  }
+}
