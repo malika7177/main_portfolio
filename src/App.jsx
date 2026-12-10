@@ -16,16 +16,35 @@ about: [
     ["Languages", "Uzbek, Russian, English, Tadjik, Turkish"],
   ],
   work: [
-    { title: "[Project title]", year: "[Year]", text: "[What you did, your role, and the result. Add numbers if you can.]" },
-    { title: "[Competition or award]", year: "[Year]", text: "[What you won or achieved and why it matters.]" },
-    { title: "[Volunteering or club]", year: "[Year]", text: "[How you helped others or led a team.]" },
-    { title: "[Research or creative work]", year: "[Year]", text: "[A short description and a link if you have one.]" },
+    { title: "Coaching", year: "2024", text: "https://coaching-pearl.vercel.app/" },
+    { title: "Cake cafe", year: "2023", text: "https://cake-web-psi.vercel.app/" },
+    { title: "Hotel", year: "2025", text: "https://hotel-website-zeta-five.vercel.app/" },
+    { title: "Architecture lesson", year: "2026", text: "https://malika7177.github.io/architecture" },
   ],
-  skills: ["[Skill 1]", "[Skill 2]", "[Skill 3]", "Leadership", "Public speaking", "Teamwork", "English (IELTS [score])"],
-  email: "you@example.com",
+  skills: [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "React",
+  "Node.js",
+  "Express.js",
+  "REST APIs",
+  "MongoDB",
+  "Git & GitHub",
+  "Computer Hardware & Architecture",
+  "Computer Systems Fundamentals",
+  "Problem-solving",
+  "Critical thinking",
+  "Leadership",
+  "Public speaking",
+  "Teamwork",
+  "Teaching & Mentoring",
+  "English (IELTS 7.5)"
+],
+  email: "malikadjrv@gmail.com",
   links: [
-    ["LinkedIn", "#"],
-    ["GitHub / Behance", "#"],
+    ["Instagram", "#"],
+    ["GitHub", "https://github.com/malika7177"],
     ["Resume (PDF)", "#"],
   ],
 };
@@ -67,18 +86,25 @@ export default function Portfolio() {
           </div>
         </section>
 
-        <section id="work">
-          <h2>Projects &amp; achievements</h2>
-          <div className="work">
-            {info.work.map((w, i) => (
-              <article key={i}>
-                <h3>{w.title}</h3>
-                <div className="when">{w.year}</div>
-                <p>{w.text}</p>
-              </article>
-            ))}
-          </div>
-        </section>
+       <section id="work">
+  <h2>Projects</h2>
+  <div className="work">
+    {info.work.map((w, i) => (
+      <article key={i}>
+        <h3>{w.title}</h3>
+        <div className="when">{w.year}</div>
+        <a
+          href={w.text}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="project-link"
+        >
+          View Project →
+        </a>
+      </article>
+    ))}
+  </div>
+</section>
 
         <section id="skills">
           <h2>Skills</h2>
