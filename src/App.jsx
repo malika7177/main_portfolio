@@ -17,7 +17,7 @@ about: [
   ],
   work: [
     { title: "Coaching", year: "2024", text: "https://coaching-pearl.vercel.app/" },
-    { title: "Cake cafe", year: "2023", text: "https://cake-web-psi.vercel.app/" },
+    { title: "Pero-travel", year: "2026", text: "https://pero-travel-theta.vercel.app/" },
     { title: "Hotel", year: "2025", text: "https://hotel-website-zeta-five.vercel.app/" },
     { title: "Architecture lesson", year: "2026", text: "https://malika7177.github.io/architecture" },
   ],
